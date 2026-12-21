@@ -1,19 +1,14 @@
 window.AUTO_MARKET_DATA = {
-  "updatedAt": "2026-12-18 17:39:50",
+  "updatedAt": "2026-12-21 21:00:18",
   "sources": {
     "margin": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPTA_RZRQ_LSHJ&columns=ALL&source=WEB&sortColumns=DIM_DATE&sortTypes=-1&pageNumber=1&pageSize=260",
     "pe": "https://www.csindex.com.cn/csindex-home/perf/indexCsiDsPe?indexCode=000300",
-    "hs300": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20260518&endDate=20261218",
-    "etf300": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510300&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20260518&end=20261218",
-    "gold": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.518880&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20260518&end=20261218",
+    "hs300": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=000300&startDate=20260521&endDate=20261221",
+    "etf300": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510300&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20260521&end=20261221",
+    "gold": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.518880&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61&klt=101&fqt=1&beg=20260521&end=20261221",
     "news": "https://np-listapi.eastmoney.com/comm/web/getNewsByColumns?client=web&biz=web_news_col&column=350&pageSize=80&page=1&req_trace=1"
   },
   "margin": [
-    {
-      "date": "2025-11-24",
-      "value": 24422.98,
-      "rawYuan": 2442297741071.0
-    },
     {
       "date": "2025-11-25",
       "value": 24462.88,
@@ -1308,13 +1303,14 @@ window.AUTO_MARKET_DATA = {
       "date": "2026-12-17",
       "value": 22039.83,
       "rawYuan": 2203982720614.0
+    },
+    {
+      "date": "2026-12-18",
+      "value": 21974.84,
+      "rawYuan": 2197484183304.0
     }
   ],
   "pe": [
-    {
-      "date": "2025-12-19",
-      "value": 14.11
-    },
     {
       "date": "2025-12-22",
       "value": 14.21
@@ -2350,30 +2346,13 @@ window.AUTO_MARKET_DATA = {
     {
       "date": "2026-12-18",
       "value": 13.17
+    },
+    {
+      "date": "2026-12-21",
+      "value": 13.14
     }
   ],
   "hs300": [
-    {
-      "date": "20260518",
-      "open": 4836.33,
-      "close": 4833.52,
-      "high": 4868.6,
-      "low": 4806.15
-    },
-    {
-      "date": "20260519",
-      "open": 4818.71,
-      "close": 4852.88,
-      "high": 4854.52,
-      "low": 4773.53
-    },
-    {
-      "date": "20260520",
-      "open": 4829.61,
-      "close": 4850.7,
-      "high": 4866.21,
-      "low": 4825.64
-    },
     {
       "date": "20260521",
       "open": 4886.24,
@@ -3388,33 +3367,16 @@ window.AUTO_MARKET_DATA = {
       "close": 3990.7,
       "high": 4018.04,
       "low": 3974.1
+    },
+    {
+      "date": "20261221",
+      "open": 3989.07,
+      "close": 3987.46,
+      "high": 4007.47,
+      "low": 3984.25
     }
   ],
   "etf300": [
-    {
-      "date": "2026-05-18",
-      "open": 4.855,
-      "close": 4.852,
-      "high": 4.885,
-      "low": 4.819,
-      "volume": 5835764.0
-    },
-    {
-      "date": "2026-05-19",
-      "open": 4.843,
-      "close": 4.869,
-      "high": 4.874,
-      "low": 4.789,
-      "volume": 9674999.0
-    },
-    {
-      "date": "2026-05-20",
-      "open": 4.845,
-      "close": 4.871,
-      "high": 4.882,
-      "low": 4.84,
-      "volume": 9597201.0
-    },
     {
       "date": "2026-05-21",
       "open": 4.897,
@@ -3669,7 +3631,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.877,
       "high": 4.914,
       "low": 4.831,
-      "volume": 6179918.0
+      "volume": 6180231.0
     },
     {
       "date": "2026-07-07",
@@ -3677,7 +3639,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.826,
       "high": 4.877,
       "low": 4.796,
-      "volume": 6986968.0
+      "volume": 6988412.0
     },
     {
       "date": "2026-07-08",
@@ -3685,7 +3647,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.798,
       "high": 4.872,
       "low": 4.793,
-      "volume": 4846848.0
+      "volume": 4856316.0
     },
     {
       "date": "2026-07-09",
@@ -3693,7 +3655,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.916,
       "high": 4.925,
       "low": 4.777,
-      "volume": 9558592.0
+      "volume": 9566648.0
     },
     {
       "date": "2026-07-10",
@@ -3701,7 +3663,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.829,
       "high": 4.949,
       "low": 4.827,
-      "volume": 8242800.0
+      "volume": 8246821.0
     },
     {
       "date": "2026-07-13",
@@ -3709,7 +3671,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.744,
       "high": 4.821,
       "low": 4.719,
-      "volume": 16190530.0
+      "volume": 16193576.0
     },
     {
       "date": "2026-07-14",
@@ -3717,7 +3679,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.837,
       "high": 4.838,
       "low": 4.696,
-      "volume": 18084400.0
+      "volume": 18088797.0
     },
     {
       "date": "2026-07-15",
@@ -3725,7 +3687,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.838,
       "high": 4.87,
       "low": 4.819,
-      "volume": 7220327.0
+      "volume": 7222497.0
     },
     {
       "date": "2026-07-16",
@@ -3733,7 +3695,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.753,
       "high": 4.825,
       "low": 4.724,
-      "volume": 16578228.0
+      "volume": 16585840.0
     },
     {
       "date": "2026-07-17",
@@ -3741,7 +3703,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.589,
       "high": 4.73,
       "low": 4.546,
-      "volume": 31647757.0
+      "volume": 31655268.0
     },
     {
       "date": "2026-07-20",
@@ -3749,7 +3711,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.65,
       "high": 4.685,
       "low": 4.577,
-      "volume": 40104538.0
+      "volume": 40106582.0
     },
     {
       "date": "2026-07-21",
@@ -3757,7 +3719,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.787,
       "high": 4.789,
       "low": 4.617,
-      "volume": 27388321.0
+      "volume": 27402851.0
     },
     {
       "date": "2026-07-22",
@@ -3765,7 +3727,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.765,
       "high": 4.823,
       "low": 4.75,
-      "volume": 12650379.0
+      "volume": 12653975.0
     },
     {
       "date": "2026-07-23",
@@ -3773,7 +3735,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.787,
       "high": 4.795,
       "low": 4.755,
-      "volume": 5811786.0
+      "volume": 5817405.0
     },
     {
       "date": "2026-07-24",
@@ -3781,7 +3743,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.701,
       "high": 4.759,
       "low": 4.699,
-      "volume": 10247632.0
+      "volume": 10251318.0
     },
     {
       "date": "2026-07-27",
@@ -3789,7 +3751,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.753,
       "high": 4.758,
       "low": 4.674,
-      "volume": 9715927.0
+      "volume": 9722343.0
     },
     {
       "date": "2026-07-28",
@@ -3797,7 +3759,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.627,
       "high": 4.7,
       "low": 4.609,
-      "volume": 16853987.0
+      "volume": 16858385.0
     },
     {
       "date": "2026-07-29",
@@ -3805,7 +3767,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.657,
       "high": 4.686,
       "low": 4.574,
-      "volume": 15092027.0
+      "volume": 15101332.0
     },
     {
       "date": "2026-07-30",
@@ -3813,7 +3775,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.605,
       "high": 4.655,
       "low": 4.536,
-      "volume": 15120389.0
+      "volume": 15123877.0
     },
     {
       "date": "2026-07-31",
@@ -3821,7 +3783,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.653,
       "high": 4.703,
       "low": 4.644,
-      "volume": 15016263.0
+      "volume": 15023188.0
     },
     {
       "date": "2026-08-03",
@@ -3829,7 +3791,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.599,
       "high": 4.638,
       "low": 4.591,
-      "volume": 9263921.0
+      "volume": 9268749.0
     },
     {
       "date": "2026-08-04",
@@ -3837,7 +3799,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.651,
       "high": 4.672,
       "low": 4.615,
-      "volume": 11730429.0
+      "volume": 11736718.0
     },
     {
       "date": "2026-08-05",
@@ -3845,7 +3807,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.714,
       "high": 4.737,
       "low": 4.613,
-      "volume": 14245658.0
+      "volume": 14252097.0
     },
     {
       "date": "2026-08-06",
@@ -3853,7 +3815,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.709,
       "high": 4.731,
       "low": 4.668,
-      "volume": 8783560.0
+      "volume": 8791332.0
     },
     {
       "date": "2026-08-07",
@@ -3861,7 +3823,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.751,
       "high": 4.764,
       "low": 4.706,
-      "volume": 9435356.0
+      "volume": 9438984.0
     },
     {
       "date": "2026-08-10",
@@ -3869,7 +3831,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.759,
       "high": 4.772,
       "low": 4.72,
-      "volume": 5610852.0
+      "volume": 5615623.0
     },
     {
       "date": "2026-08-11",
@@ -3877,7 +3839,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.728,
       "high": 4.775,
       "low": 4.722,
-      "volume": 5353219.0
+      "volume": 5357902.0
     },
     {
       "date": "2026-08-12",
@@ -3885,7 +3847,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.748,
       "high": 4.759,
       "low": 4.72,
-      "volume": 9010137.0
+      "volume": 9014177.0
     },
     {
       "date": "2026-08-13",
@@ -3893,7 +3855,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.729,
       "high": 4.786,
       "low": 4.725,
-      "volume": 9155827.0
+      "volume": 9161754.0
     },
     {
       "date": "2026-08-14",
@@ -3901,7 +3863,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.726,
       "high": 4.742,
       "low": 4.701,
-      "volume": 6859530.0
+      "volume": 6865046.0
     },
     {
       "date": "2026-08-17",
@@ -3909,7 +3871,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.801,
       "high": 4.802,
       "low": 4.725,
-      "volume": 8356561.0
+      "volume": 8359398.0
     },
     {
       "date": "2026-08-18",
@@ -3917,7 +3879,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.787,
       "high": 4.803,
       "low": 4.751,
-      "volume": 6576444.0
+      "volume": 6578991.0
     },
     {
       "date": "2026-08-19",
@@ -3925,7 +3887,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.654,
       "high": 4.749,
       "low": 4.627,
-      "volume": 15327229.0
+      "volume": 15346321.0
     },
     {
       "date": "2026-08-20",
@@ -3933,7 +3895,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.653,
       "high": 4.689,
       "low": 4.632,
-      "volume": 7488663.0
+      "volume": 7492333.0
     },
     {
       "date": "2026-08-21",
@@ -3941,7 +3903,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.68,
       "high": 4.693,
       "low": 4.641,
-      "volume": 7273846.0
+      "volume": 7275880.0
     },
     {
       "date": "2026-08-24",
@@ -3949,7 +3911,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.627,
       "high": 4.692,
       "low": 4.593,
-      "volume": 9229738.0
+      "volume": 9233513.0
     },
     {
       "date": "2026-08-25",
@@ -3957,7 +3919,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.616,
       "high": 4.639,
       "low": 4.587,
-      "volume": 7452568.0
+      "volume": 7456959.0
     },
     {
       "date": "2026-08-26",
@@ -3965,7 +3927,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.652,
       "high": 4.68,
       "low": 4.611,
-      "volume": 8463209.0
+      "volume": 8472199.0
     },
     {
       "date": "2026-08-27",
@@ -3973,7 +3935,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.691,
       "high": 4.694,
       "low": 4.649,
-      "volume": 6419297.0
+      "volume": 6423003.0
     },
     {
       "date": "2026-08-28",
@@ -3981,7 +3943,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.679,
       "high": 4.706,
       "low": 4.675,
-      "volume": 6046933.0
+      "volume": 6051520.0
     },
     {
       "date": "2026-08-31",
@@ -3989,7 +3951,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.685,
       "high": 4.692,
       "low": 4.618,
-      "volume": 6731265.0
+      "volume": 6734186.0
     },
     {
       "date": "2026-09-01",
@@ -3997,7 +3959,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.684,
       "high": 4.705,
       "low": 4.666,
-      "volume": 8467983.0
+      "volume": 8470761.0
     },
     {
       "date": "2026-09-02",
@@ -4005,7 +3967,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.62,
       "high": 4.654,
       "low": 4.601,
-      "volume": 6364598.0
+      "volume": 6371498.0
     },
     {
       "date": "2026-09-03",
@@ -4013,7 +3975,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.621,
       "high": 4.65,
       "low": 4.605,
-      "volume": 4981830.0
+      "volume": 4984729.0
     },
     {
       "date": "2026-09-04",
@@ -4021,7 +3983,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.616,
       "high": 4.672,
       "low": 4.599,
-      "volume": 8414655.0
+      "volume": 8418561.0
     },
     {
       "date": "2026-09-07",
@@ -4029,7 +3991,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.634,
       "high": 4.649,
       "low": 4.612,
-      "volume": 9930783.0
+      "volume": 9934032.0
     },
     {
       "date": "2026-09-08",
@@ -4037,7 +3999,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.624,
       "high": 4.657,
       "low": 4.61,
-      "volume": 6125122.0
+      "volume": 6126308.0
     },
     {
       "date": "2026-09-09",
@@ -4045,7 +4007,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.637,
       "high": 4.648,
       "low": 4.613,
-      "volume": 5732887.0
+      "volume": 5733990.0
     },
     {
       "date": "2026-09-10",
@@ -4053,7 +4015,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.617,
       "high": 4.64,
       "low": 4.599,
-      "volume": 4388541.0
+      "volume": 4389773.0
     },
     {
       "date": "2026-09-11",
@@ -4061,7 +4023,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.579,
       "high": 4.592,
       "low": 4.532,
-      "volume": 9666652.0
+      "volume": 9671071.0
     },
     {
       "date": "2026-09-14",
@@ -4069,7 +4031,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.552,
       "high": 4.574,
       "low": 4.538,
-      "volume": 6291774.0
+      "volume": 6295374.0
     },
     {
       "date": "2026-09-15",
@@ -4077,7 +4039,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.523,
       "high": 4.568,
       "low": 4.515,
-      "volume": 6973418.0
+      "volume": 6978691.0
     },
     {
       "date": "2026-09-16",
@@ -4085,7 +4047,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.55,
       "high": 4.555,
       "low": 4.485,
-      "volume": 9687597.0
+      "volume": 9692469.0
     },
     {
       "date": "2026-09-17",
@@ -4093,7 +4055,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.532,
       "high": 4.568,
       "low": 4.524,
-      "volume": 5075461.0
+      "volume": 5077751.0
     },
     {
       "date": "2026-09-18",
@@ -4101,7 +4063,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.582,
       "high": 4.596,
       "low": 4.548,
-      "volume": 6297211.0
+      "volume": 6300722.0
     },
     {
       "date": "2026-09-21",
@@ -4109,7 +4071,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.608,
       "high": 4.615,
       "low": 4.581,
-      "volume": 5702039.0
+      "volume": 5704356.0
     },
     {
       "date": "2026-09-22",
@@ -4117,7 +4079,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.613,
       "high": 4.658,
       "low": 4.612,
-      "volume": 6445874.0
+      "volume": 6450914.0
     },
     {
       "date": "2026-09-23",
@@ -4125,7 +4087,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.59,
       "high": 4.621,
       "low": 4.586,
-      "volume": 6364575.0
+      "volume": 6366412.0
     },
     {
       "date": "2026-09-24",
@@ -4133,7 +4095,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.515,
       "high": 4.579,
       "low": 4.512,
-      "volume": 7102519.0
+      "volume": 7106545.0
     },
     {
       "date": "2026-09-28",
@@ -4141,7 +4103,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.417,
       "high": 4.503,
       "low": 4.397,
-      "volume": 9864089.0
+      "volume": 9867811.0
     },
     {
       "date": "2026-09-29",
@@ -4149,7 +4111,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.416,
       "high": 4.431,
       "low": 4.398,
-      "volume": 4685014.0
+      "volume": 4691700.0
     },
     {
       "date": "2026-09-30",
@@ -4157,7 +4119,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.432,
       "high": 4.444,
       "low": 4.415,
-      "volume": 4958544.0
+      "volume": 4964818.0
     },
     {
       "date": "2026-10-08",
@@ -4165,7 +4127,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.389,
       "high": 4.459,
       "low": 4.358,
-      "volume": 7508725.0
+      "volume": 7518623.0
     },
     {
       "date": "2026-10-09",
@@ -4173,7 +4135,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.385,
       "high": 4.4,
       "low": 4.309,
-      "volume": 12767331.0
+      "volume": 12769396.0
     },
     {
       "date": "2026-10-12",
@@ -4181,7 +4143,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.36,
       "high": 4.408,
       "low": 4.351,
-      "volume": 6962188.0
+      "volume": 6966730.0
     },
     {
       "date": "2026-10-13",
@@ -4189,7 +4151,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.345,
       "high": 4.384,
       "low": 4.286,
-      "volume": 10815479.0
+      "volume": 10816886.0
     },
     {
       "date": "2026-10-14",
@@ -4197,7 +4159,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.294,
       "high": 4.351,
       "low": 4.284,
-      "volume": 8864445.0
+      "volume": 8871849.0
     },
     {
       "date": "2026-10-15",
@@ -4205,7 +4167,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.242,
       "high": 4.25,
       "low": 4.187,
-      "volume": 15787695.0
+      "volume": 15796311.0
     },
     {
       "date": "2026-10-16",
@@ -4213,7 +4175,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.236,
       "high": 4.282,
       "low": 4.2,
-      "volume": 37995085.0
+      "volume": 38013324.0
     },
     {
       "date": "2026-10-19",
@@ -4221,7 +4183,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.24,
       "high": 4.267,
       "low": 4.22,
-      "volume": 12105648.0
+      "volume": 12112933.0
     },
     {
       "date": "2026-10-20",
@@ -4229,7 +4191,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.22,
       "high": 4.25,
       "low": 4.186,
-      "volume": 10577403.0
+      "volume": 10583106.0
     },
     {
       "date": "2026-10-21",
@@ -4237,7 +4199,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.185,
       "high": 4.237,
       "low": 4.17,
-      "volume": 14153393.0
+      "volume": 14157431.0
     },
     {
       "date": "2026-10-22",
@@ -4245,7 +4207,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.107,
       "high": 4.189,
       "low": 4.097,
-      "volume": 35419780.0
+      "volume": 35432517.0
     },
     {
       "date": "2026-10-23",
@@ -4253,7 +4215,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.178,
       "high": 4.186,
       "low": 4.031,
-      "volume": 37556082.0
+      "volume": 37564678.0
     },
     {
       "date": "2026-10-26",
@@ -4261,7 +4223,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.179,
       "high": 4.187,
       "low": 4.13,
-      "volume": 21198447.0
+      "volume": 21205898.0
     },
     {
       "date": "2026-10-27",
@@ -4269,7 +4231,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.123,
       "high": 4.192,
       "low": 4.123,
-      "volume": 14039888.0
+      "volume": 14050626.0
     },
     {
       "date": "2026-10-28",
@@ -4277,7 +4239,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.152,
       "high": 4.166,
       "low": 4.132,
-      "volume": 10986237.0
+      "volume": 10999969.0
     },
     {
       "date": "2026-10-29",
@@ -4285,7 +4247,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.111,
       "high": 4.146,
       "low": 4.103,
-      "volume": 21619193.0
+      "volume": 21624725.0
     },
     {
       "date": "2026-10-30",
@@ -4293,7 +4255,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.065,
       "high": 4.126,
       "low": 4.046,
-      "volume": 21130014.0
+      "volume": 21146409.0
     },
     {
       "date": "2026-11-02",
@@ -4301,7 +4263,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.085,
       "high": 4.12,
       "low": 4.065,
-      "volume": 29514531.0
+      "volume": 29520507.0
     },
     {
       "date": "2026-11-03",
@@ -4309,7 +4271,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.092,
       "high": 4.106,
       "low": 4.041,
-      "volume": 46539654.0
+      "volume": 46557120.0
     },
     {
       "date": "2026-11-04",
@@ -4317,7 +4279,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.175,
       "high": 4.191,
       "low": 4.062,
-      "volume": 30473917.0
+      "volume": 30477344.0
     },
     {
       "date": "2026-11-05",
@@ -4325,7 +4287,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.195,
       "high": 4.216,
       "low": 4.145,
-      "volume": 17982072.0
+      "volume": 17992284.0
     },
     {
       "date": "2026-11-06",
@@ -4333,7 +4295,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.124,
       "high": 4.169,
       "low": 4.095,
-      "volume": 12629370.0
+      "volume": 12638849.0
     },
     {
       "date": "2026-11-09",
@@ -4341,7 +4303,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.13,
       "high": 4.16,
       "low": 4.13,
-      "volume": 10649267.0
+      "volume": 10670049.0
     },
     {
       "date": "2026-11-10",
@@ -4349,7 +4311,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.135,
       "high": 4.168,
       "low": 4.128,
-      "volume": 12031067.0
+      "volume": 12036140.0
     },
     {
       "date": "2026-11-11",
@@ -4357,7 +4319,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.15,
       "high": 4.162,
       "low": 4.109,
-      "volume": 10560363.0
+      "volume": 10564161.0
     },
     {
       "date": "2026-11-12",
@@ -4365,7 +4327,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.114,
       "high": 4.177,
       "low": 4.108,
-      "volume": 11631446.0
+      "volume": 11635541.0
     },
     {
       "date": "2026-11-13",
@@ -4373,7 +4335,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.083,
       "high": 4.127,
       "low": 4.076,
-      "volume": 8510502.0
+      "volume": 8516927.0
     },
     {
       "date": "2026-11-16",
@@ -4381,7 +4343,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.054,
       "high": 4.075,
       "low": 4.036,
-      "volume": 19985629.0
+      "volume": 19995657.0
     },
     {
       "date": "2026-11-17",
@@ -4389,7 +4351,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.042,
       "high": 4.061,
       "low": 4.018,
-      "volume": 20078506.0
+      "volume": 20081649.0
     },
     {
       "date": "2026-11-18",
@@ -4397,7 +4359,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.058,
       "high": 4.065,
       "low": 4.023,
-      "volume": 18843618.0
+      "volume": 18850193.0
     },
     {
       "date": "2026-11-19",
@@ -4405,7 +4367,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.06,
       "high": 4.072,
       "low": 4.013,
-      "volume": 27909417.0
+      "volume": 27922183.0
     },
     {
       "date": "2026-11-20",
@@ -4413,7 +4375,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.018,
       "high": 4.035,
       "low": 3.97,
-      "volume": 45417170.0
+      "volume": 45441437.0
     },
     {
       "date": "2026-11-23",
@@ -4421,7 +4383,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.023,
       "high": 4.045,
       "low": 3.976,
-      "volume": 13939903.0
+      "volume": 13948467.0
     },
     {
       "date": "2026-11-24",
@@ -4429,7 +4391,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.033,
       "high": 4.084,
       "low": 4.031,
-      "volume": 13717503.0
+      "volume": 13722816.0
     },
     {
       "date": "2026-11-25",
@@ -4437,7 +4399,7 @@ window.AUTO_MARKET_DATA = {
       "close": 3.97,
       "high": 4.013,
       "low": 3.962,
-      "volume": 19830746.0
+      "volume": 19838702.0
     },
     {
       "date": "2026-11-26",
@@ -4445,7 +4407,7 @@ window.AUTO_MARKET_DATA = {
       "close": 3.959,
       "high": 3.995,
       "low": 3.952,
-      "volume": 8606401.0
+      "volume": 8620092.0
     },
     {
       "date": "2026-11-27",
@@ -4453,7 +4415,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.162,
       "high": 4.162,
       "low": 3.958,
-      "volume": 30280345.0
+      "volume": 30300534.0
     },
     {
       "date": "2026-11-30",
@@ -4461,7 +4423,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.183,
       "high": 4.195,
       "low": 4.103,
-      "volume": 31816542.0
+      "volume": 31827060.0
     },
     {
       "date": "2026-12-01",
@@ -4469,7 +4431,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.159,
       "high": 4.175,
       "low": 4.141,
-      "volume": 18069391.0
+      "volume": 18079588.0
     },
     {
       "date": "2026-12-02",
@@ -4477,7 +4439,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.151,
       "high": 4.168,
       "low": 4.128,
-      "volume": 10362572.0
+      "volume": 10366107.0
     },
     {
       "date": "2026-12-03",
@@ -4485,7 +4447,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.129,
       "high": 4.153,
       "low": 4.123,
-      "volume": 5936082.0
+      "volume": 5942615.0
     },
     {
       "date": "2026-12-04",
@@ -4493,7 +4455,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.08,
       "high": 4.154,
       "low": 4.069,
-      "volume": 38800066.0
+      "volume": 38812065.0
     },
     {
       "date": "2026-12-07",
@@ -4501,7 +4463,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.063,
       "high": 4.084,
       "low": 4.045,
-      "volume": 23873435.0
+      "volume": 23879649.0
     },
     {
       "date": "2026-12-08",
@@ -4509,7 +4471,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.088,
       "high": 4.1,
       "low": 4.045,
-      "volume": 8590663.0
+      "volume": 8598717.0
     },
     {
       "date": "2026-12-09",
@@ -4517,7 +4479,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.069,
       "high": 4.08,
       "low": 4.056,
-      "volume": 5166145.0
+      "volume": 5170072.0
     },
     {
       "date": "2026-12-10",
@@ -4525,7 +4487,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.093,
       "high": 4.135,
       "low": 4.069,
-      "volume": 8300363.0
+      "volume": 8305843.0
     },
     {
       "date": "2026-12-11",
@@ -4533,7 +4495,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.067,
       "high": 4.075,
       "low": 4.025,
-      "volume": 10973909.0
+      "volume": 10980073.0
     },
     {
       "date": "2026-12-14",
@@ -4541,7 +4503,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.07,
       "high": 4.1,
       "low": 4.057,
-      "volume": 8773676.0
+      "volume": 8786322.0
     },
     {
       "date": "2026-12-15",
@@ -4549,7 +4511,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.065,
       "high": 4.08,
       "low": 4.048,
-      "volume": 8967281.0
+      "volume": 8968956.0
     },
     {
       "date": "2026-12-16",
@@ -4557,7 +4519,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.071,
       "high": 4.09,
       "low": 4.038,
-      "volume": 9644298.0
+      "volume": 9649773.0
     },
     {
       "date": "2026-12-17",
@@ -4565,7 +4527,7 @@ window.AUTO_MARKET_DATA = {
       "close": 4.069,
       "high": 4.09,
       "low": 4.062,
-      "volume": 16426023.0
+      "volume": 16430983.0
     },
     {
       "date": "2026-12-18",
@@ -4573,34 +4535,18 @@ window.AUTO_MARKET_DATA = {
       "close": 4.078,
       "high": 4.098,
       "low": 4.051,
-      "volume": 36164338.0
+      "volume": 36178114.0
+    },
+    {
+      "date": "2026-12-21",
+      "open": 4.074,
+      "close": 4.065,
+      "high": 4.09,
+      "low": 4.063,
+      "volume": 11342234.0
     }
   ],
   "gold": [
-    {
-      "date": "2026-05-18",
-      "open": 9.44,
-      "close": 9.513,
-      "high": 9.534,
-      "low": 9.435,
-      "volume": 4769785.0
-    },
-    {
-      "date": "2026-05-19",
-      "open": 9.519,
-      "close": 9.515,
-      "high": 9.554,
-      "low": 9.485,
-      "volume": 2643764.0
-    },
-    {
-      "date": "2026-05-20",
-      "open": 9.4,
-      "close": 9.367,
-      "high": 9.4,
-      "low": 9.332,
-      "volume": 5463215.0
-    },
     {
       "date": "2026-05-21",
       "open": 9.53,
@@ -4855,7 +4801,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.631,
       "high": 8.738,
       "low": 8.62,
-      "volume": 3162708.0
+      "volume": 3163113.0
     },
     {
       "date": "2026-07-07",
@@ -4863,7 +4809,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.597,
       "high": 8.62,
       "low": 8.564,
-      "volume": 2238577.0
+      "volume": 2239632.0
     },
     {
       "date": "2026-07-08",
@@ -4871,7 +4817,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.589,
       "high": 8.605,
       "low": 8.53,
-      "volume": 2410682.0
+      "volume": 2411995.0
     },
     {
       "date": "2026-07-09",
@@ -4879,7 +4825,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.544,
       "high": 8.55,
       "low": 8.446,
-      "volume": 2454207.0
+      "volume": 2455387.0
     },
     {
       "date": "2026-07-10",
@@ -4887,7 +4833,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.541,
       "high": 8.587,
       "low": 8.538,
-      "volume": 2282915.0
+      "volume": 2285437.0
     },
     {
       "date": "2026-07-13",
@@ -4895,7 +4841,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.419,
       "high": 8.497,
       "low": 8.413,
-      "volume": 3020485.0
+      "volume": 3021021.0
     },
     {
       "date": "2026-07-14",
@@ -4903,7 +4849,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.373,
       "high": 8.389,
       "low": 8.302,
-      "volume": 2362128.0
+      "volume": 2362524.0
     },
     {
       "date": "2026-07-15",
@@ -4911,7 +4857,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.369,
       "high": 8.42,
       "low": 8.347,
-      "volume": 2283310.0
+      "volume": 2284625.0
     },
     {
       "date": "2026-07-16",
@@ -4919,7 +4865,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.363,
       "high": 8.395,
       "low": 8.349,
-      "volume": 1800219.0
+      "volume": 1800882.0
     },
     {
       "date": "2026-07-17",
@@ -4927,7 +4873,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.311,
       "high": 8.326,
       "low": 8.256,
-      "volume": 2844769.0
+      "volume": 2845172.0
     },
     {
       "date": "2026-07-20",
@@ -4935,7 +4881,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.318,
       "high": 8.362,
       "low": 8.3,
-      "volume": 2007208.0
+      "volume": 2007788.0
     },
     {
       "date": "2026-07-21",
@@ -4943,7 +4889,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.468,
       "high": 8.477,
       "low": 8.345,
-      "volume": 3211973.0
+      "volume": 3215255.0
     },
     {
       "date": "2026-07-22",
@@ -4951,7 +4897,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.56,
       "high": 8.614,
       "low": 8.546,
-      "volume": 6494273.0
+      "volume": 6495545.0
     },
     {
       "date": "2026-07-23",
@@ -4959,7 +4905,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.56,
       "high": 8.61,
       "low": 8.541,
-      "volume": 3712662.0
+      "volume": 3715772.0
     },
     {
       "date": "2026-07-24",
@@ -4967,7 +4913,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.385,
       "high": 8.42,
       "low": 8.36,
-      "volume": 3696369.0
+      "volume": 3698158.0
     },
     {
       "date": "2026-07-27",
@@ -4975,7 +4921,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.502,
       "high": 8.527,
       "low": 8.476,
-      "volume": 2567335.0
+      "volume": 2568138.0
     },
     {
       "date": "2026-07-28",
@@ -4983,7 +4929,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.4,
       "high": 8.406,
       "low": 8.372,
-      "volume": 2137057.0
+      "volume": 2138079.0
     },
     {
       "date": "2026-07-29",
@@ -4991,7 +4937,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.392,
       "high": 8.399,
       "low": 8.34,
-      "volume": 2715564.0
+      "volume": 2717917.0
     },
     {
       "date": "2026-07-30",
@@ -4999,7 +4945,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.36,
       "high": 8.484,
       "low": 8.35,
-      "volume": 4033315.0
+      "volume": 4034163.0
     },
     {
       "date": "2026-07-31",
@@ -5007,7 +4953,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.433,
       "high": 8.464,
       "low": 8.42,
-      "volume": 2983895.0
+      "volume": 2984756.0
     },
     {
       "date": "2026-08-03",
@@ -5015,7 +4961,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.417,
       "high": 8.43,
       "low": 8.383,
-      "volume": 3223144.0
+      "volume": 3223850.0
     },
     {
       "date": "2026-08-04",
@@ -5023,7 +4969,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.408,
       "high": 8.425,
       "low": 8.391,
-      "volume": 2442897.0
+      "volume": 2443607.0
     },
     {
       "date": "2026-08-05",
@@ -5031,7 +4977,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.64,
       "high": 8.644,
       "low": 8.442,
-      "volume": 7474522.0
+      "volume": 7478965.0
     },
     {
       "date": "2026-08-06",
@@ -5039,7 +4985,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.795,
       "high": 8.905,
       "low": 8.783,
-      "volume": 8200628.0
+      "volume": 8202328.0
     },
     {
       "date": "2026-08-07",
@@ -5047,7 +4993,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.892,
       "high": 8.892,
       "low": 8.774,
-      "volume": 6963895.0
+      "volume": 6973134.0
     },
     {
       "date": "2026-08-10",
@@ -5055,7 +5001,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.005,
       "high": 9.005,
       "low": 8.908,
-      "volume": 6699550.0
+      "volume": 6704020.0
     },
     {
       "date": "2026-08-11",
@@ -5063,7 +5009,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.009,
       "high": 9.163,
       "low": 9.001,
-      "volume": 9266083.0
+      "volume": 9271048.0
     },
     {
       "date": "2026-08-12",
@@ -5071,7 +5017,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.103,
       "high": 9.121,
       "low": 9.051,
-      "volume": 5861954.0
+      "volume": 5869310.0
     },
     {
       "date": "2026-08-13",
@@ -5079,7 +5025,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.042,
       "high": 9.144,
       "low": 9.016,
-      "volume": 5373857.0
+      "volume": 5386575.0
     },
     {
       "date": "2026-08-14",
@@ -5087,7 +5033,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.946,
       "high": 8.949,
       "low": 8.891,
-      "volume": 5250784.0
+      "volume": 5254279.0
     },
     {
       "date": "2026-08-17",
@@ -5095,7 +5041,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.068,
       "high": 9.095,
       "low": 9.048,
-      "volume": 4450546.0
+      "volume": 4453403.0
     },
     {
       "date": "2026-08-18",
@@ -5103,7 +5049,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.078,
       "high": 9.126,
       "low": 9.047,
-      "volume": 3597531.0
+      "volume": 3600620.0
     },
     {
       "date": "2026-08-19",
@@ -5111,7 +5057,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.974,
       "high": 9.011,
       "low": 8.949,
-      "volume": 4002566.0
+      "volume": 4003693.0
     },
     {
       "date": "2026-08-20",
@@ -5119,7 +5065,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.234,
       "high": 9.253,
       "low": 9.2,
-      "volume": 5522733.0
+      "volume": 5525954.0
     },
     {
       "date": "2026-08-21",
@@ -5127,7 +5073,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.388,
       "high": 9.391,
       "low": 9.295,
-      "volume": 8229367.0
+      "volume": 8236671.0
     },
     {
       "date": "2026-08-24",
@@ -5135,7 +5081,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.564,
       "high": 9.582,
       "low": 9.48,
-      "volume": 9136328.0
+      "volume": 9151952.0
     },
     {
       "date": "2026-08-25",
@@ -5143,7 +5089,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.533,
       "high": 9.62,
       "low": 9.497,
-      "volume": 9249732.0
+      "volume": 9254711.0
     },
     {
       "date": "2026-08-26",
@@ -5151,7 +5097,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.517,
       "high": 9.588,
       "low": 9.498,
-      "volume": 5712794.0
+      "volume": 5716358.0
     },
     {
       "date": "2026-08-27",
@@ -5159,7 +5105,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.446,
       "high": 9.54,
       "low": 9.445,
-      "volume": 5729584.0
+      "volume": 5734537.0
     },
     {
       "date": "2026-08-28",
@@ -5167,7 +5113,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.475,
       "high": 9.475,
       "low": 9.398,
-      "volume": 4737014.0
+      "volume": 4746040.0
     },
     {
       "date": "2026-08-31",
@@ -5175,7 +5121,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.135,
       "high": 9.171,
       "low": 9.05,
-      "volume": 9381908.0
+      "volume": 9386668.0
     },
     {
       "date": "2026-09-01",
@@ -5183,7 +5129,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.118,
       "high": 9.156,
       "low": 9.108,
-      "volume": 4510449.0
+      "volume": 4513438.0
     },
     {
       "date": "2026-09-02",
@@ -5191,7 +5137,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.902,
       "high": 8.922,
       "low": 8.833,
-      "volume": 8497015.0
+      "volume": 8502902.0
     },
     {
       "date": "2026-09-03",
@@ -5199,7 +5145,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.105,
       "high": 9.135,
       "low": 9.045,
-      "volume": 6510650.0
+      "volume": 6515266.0
     },
     {
       "date": "2026-09-04",
@@ -5207,7 +5153,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.164,
       "high": 9.218,
       "low": 9.16,
-      "volume": 4615570.0
+      "volume": 4620637.0
     },
     {
       "date": "2026-09-07",
@@ -5215,7 +5161,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.024,
       "high": 9.076,
       "low": 9.009,
-      "volume": 5015778.0
+      "volume": 5056779.0
     },
     {
       "date": "2026-09-08",
@@ -5223,7 +5169,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.047,
       "high": 9.123,
       "low": 9.039,
-      "volume": 4143978.0
+      "volume": 4146073.0
     },
     {
       "date": "2026-09-09",
@@ -5231,7 +5177,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.041,
       "high": 9.052,
       "low": 8.97,
-      "volume": 4486997.0
+      "volume": 4489409.0
     },
     {
       "date": "2026-09-10",
@@ -5239,7 +5185,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.083,
       "high": 9.105,
       "low": 9.051,
-      "volume": 4410136.0
+      "volume": 4412170.0
     },
     {
       "date": "2026-09-11",
@@ -5247,7 +5193,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.943,
       "high": 8.963,
       "low": 8.852,
-      "volume": 6178323.0
+      "volume": 6184645.0
     },
     {
       "date": "2026-09-14",
@@ -5255,7 +5201,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.875,
       "high": 8.95,
       "low": 8.875,
-      "volume": 4548250.0
+      "volume": 4553297.0
     },
     {
       "date": "2026-09-15",
@@ -5263,7 +5209,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.829,
       "high": 8.879,
       "low": 8.814,
-      "volume": 4113994.0
+      "volume": 4115621.0
     },
     {
       "date": "2026-09-16",
@@ -5271,7 +5217,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.905,
       "high": 8.924,
       "low": 8.804,
-      "volume": 5570271.0
+      "volume": 5571668.0
     },
     {
       "date": "2026-09-17",
@@ -5279,7 +5225,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.856,
       "high": 8.888,
       "low": 8.787,
-      "volume": 5727482.0
+      "volume": 5728207.0
     },
     {
       "date": "2026-09-18",
@@ -5287,7 +5233,7 @@ window.AUTO_MARKET_DATA = {
       "close": 9.009,
       "high": 9.026,
       "low": 8.896,
-      "volume": 6013088.0
+      "volume": 6015298.0
     },
     {
       "date": "2026-09-21",
@@ -5295,7 +5241,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.93,
       "high": 8.993,
       "low": 8.917,
-      "volume": 4239805.0
+      "volume": 4245215.0
     },
     {
       "date": "2026-09-22",
@@ -5303,7 +5249,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.859,
       "high": 8.941,
       "low": 8.854,
-      "volume": 5843502.0
+      "volume": 5849958.0
     },
     {
       "date": "2026-09-23",
@@ -5311,7 +5257,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.897,
       "high": 8.919,
       "low": 8.886,
-      "volume": 3212103.0
+      "volume": 3213372.0
     },
     {
       "date": "2026-09-24",
@@ -5319,7 +5265,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.788,
       "high": 8.846,
       "low": 8.783,
-      "volume": 4218092.0
+      "volume": 4237356.0
     },
     {
       "date": "2026-09-28",
@@ -5327,7 +5273,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.568,
       "high": 8.677,
       "low": 8.566,
-      "volume": 4746192.0
+      "volume": 4751179.0
     },
     {
       "date": "2026-09-29",
@@ -5335,7 +5281,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.519,
       "high": 8.534,
       "low": 8.484,
-      "volume": 3775579.0
+      "volume": 3776411.0
     },
     {
       "date": "2026-09-30",
@@ -5343,7 +5289,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.633,
       "high": 8.633,
       "low": 8.562,
-      "volume": 3137814.0
+      "volume": 3140104.0
     },
     {
       "date": "2026-10-08",
@@ -5351,7 +5297,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.474,
       "high": 8.519,
       "low": 8.458,
-      "volume": 3837593.0
+      "volume": 3838938.0
     },
     {
       "date": "2026-10-09",
@@ -5359,7 +5305,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.617,
       "high": 8.647,
       "low": 8.553,
-      "volume": 4221084.0
+      "volume": 4225578.0
     },
     {
       "date": "2026-10-12",
@@ -5367,7 +5313,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.585,
       "high": 8.647,
       "low": 8.579,
-      "volume": 3115560.0
+      "volume": 3117174.0
     },
     {
       "date": "2026-10-13",
@@ -5375,7 +5321,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.599,
       "high": 8.621,
       "low": 8.516,
-      "volume": 3787500.0
+      "volume": 3789504.0
     },
     {
       "date": "2026-10-14",
@@ -5383,7 +5329,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.501,
       "high": 8.553,
       "low": 8.498,
-      "volume": 3135939.0
+      "volume": 3136791.0
     },
     {
       "date": "2026-10-15",
@@ -5391,7 +5337,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.472,
       "high": 8.527,
       "low": 8.468,
-      "volume": 3411753.0
+      "volume": 3423109.0
     },
     {
       "date": "2026-10-16",
@@ -5399,7 +5345,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.554,
       "high": 8.56,
       "low": 8.497,
-      "volume": 3335685.0
+      "volume": 3337220.0
     },
     {
       "date": "2026-10-19",
@@ -5407,7 +5353,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.553,
       "high": 8.564,
       "low": 8.53,
-      "volume": 2851998.0
+      "volume": 2853337.0
     },
     {
       "date": "2026-10-20",
@@ -5415,7 +5361,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.457,
       "high": 8.481,
       "low": 8.427,
-      "volume": 3495776.0
+      "volume": 3497798.0
     },
     {
       "date": "2026-10-21",
@@ -5423,7 +5369,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.412,
       "high": 8.45,
       "low": 8.408,
-      "volume": 2951752.0
+      "volume": 2955783.0
     },
     {
       "date": "2026-10-22",
@@ -5431,7 +5377,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.36,
       "high": 8.429,
       "low": 8.306,
-      "volume": 5369807.0
+      "volume": 5371421.0
     },
     {
       "date": "2026-10-23",
@@ -5439,7 +5385,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.199,
       "high": 8.228,
       "low": 8.139,
-      "volume": 6826344.0
+      "volume": 6830831.0
     },
     {
       "date": "2026-10-26",
@@ -5447,7 +5393,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.185,
       "high": 8.212,
       "low": 8.13,
-      "volume": 3415931.0
+      "volume": 3418617.0
     },
     {
       "date": "2026-10-27",
@@ -5455,7 +5401,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.167,
       "high": 8.208,
       "low": 8.165,
-      "volume": 3057946.0
+      "volume": 3060600.0
     },
     {
       "date": "2026-10-28",
@@ -5463,7 +5409,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.226,
       "high": 8.286,
       "low": 8.22,
-      "volume": 2680460.0
+      "volume": 2681566.0
     },
     {
       "date": "2026-10-29",
@@ -5471,7 +5417,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.224,
       "high": 8.293,
       "low": 8.202,
-      "volume": 2985418.0
+      "volume": 2987818.0
     },
     {
       "date": "2026-10-30",
@@ -5479,7 +5425,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.115,
       "high": 8.176,
       "low": 8.112,
-      "volume": 3368515.0
+      "volume": 3372299.0
     },
     {
       "date": "2026-11-02",
@@ -5487,7 +5433,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.941,
       "high": 7.97,
       "low": 7.927,
-      "volume": 4223902.0
+      "volume": 4224898.0
     },
     {
       "date": "2026-11-03",
@@ -5495,7 +5441,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.989,
       "high": 8.07,
       "low": 7.988,
-      "volume": 4340551.0
+      "volume": 4343773.0
     },
     {
       "date": "2026-11-04",
@@ -5503,7 +5449,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.229,
       "high": 8.23,
       "low": 8.021,
-      "volume": 8582623.0
+      "volume": 8588332.0
     },
     {
       "date": "2026-11-05",
@@ -5511,7 +5457,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.42,
       "high": 8.453,
       "low": 8.377,
-      "volume": 9188027.0
+      "volume": 9192084.0
     },
     {
       "date": "2026-11-06",
@@ -5519,7 +5465,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.253,
       "high": 8.32,
       "low": 8.229,
-      "volume": 4575205.0
+      "volume": 4577822.0
     },
     {
       "date": "2026-11-09",
@@ -5527,7 +5473,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.375,
       "high": 8.431,
       "low": 8.367,
-      "volume": 4128254.0
+      "volume": 4130259.0
     },
     {
       "date": "2026-11-10",
@@ -5535,7 +5481,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.398,
       "high": 8.438,
       "low": 8.376,
-      "volume": 3563097.0
+      "volume": 3565695.0
     },
     {
       "date": "2026-11-11",
@@ -5543,7 +5489,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.289,
       "high": 8.299,
       "low": 8.231,
-      "volume": 3482229.0
+      "volume": 3483049.0
     },
     {
       "date": "2026-11-12",
@@ -5551,7 +5497,7 @@ window.AUTO_MARKET_DATA = {
       "close": 8.085,
       "high": 8.165,
       "low": 8.08,
-      "volume": 4800817.0
+      "volume": 4804622.0
     },
     {
       "date": "2026-11-13",
@@ -5559,7 +5505,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.954,
       "high": 8.012,
       "low": 7.938,
-      "volume": 5860874.0
+      "volume": 5863994.0
     },
     {
       "date": "2026-11-16",
@@ -5567,7 +5513,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.852,
       "high": 7.942,
       "low": 7.823,
-      "volume": 5629392.0
+      "volume": 5632774.0
     },
     {
       "date": "2026-11-17",
@@ -5575,7 +5521,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.897,
       "high": 7.934,
       "low": 7.847,
-      "volume": 4205388.0
+      "volume": 4208824.0
     },
     {
       "date": "2026-11-18",
@@ -5583,7 +5529,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.707,
       "high": 7.804,
       "low": 7.703,
-      "volume": 5417957.0
+      "volume": 5423225.0
     },
     {
       "date": "2026-11-19",
@@ -5591,7 +5537,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.612,
       "high": 7.667,
       "low": 7.539,
-      "volume": 5532944.0
+      "volume": 5534908.0
     },
     {
       "date": "2026-11-20",
@@ -5599,7 +5545,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.282,
       "high": 7.339,
       "low": 7.183,
-      "volume": 10426971.0
+      "volume": 10431801.0
     },
     {
       "date": "2026-11-23",
@@ -5607,7 +5553,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.396,
       "high": 7.408,
       "low": 7.304,
-      "volume": 6423338.0
+      "volume": 6424574.0
     },
     {
       "date": "2026-11-24",
@@ -5615,7 +5561,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.391,
       "high": 7.505,
       "low": 7.368,
-      "volume": 5722771.0
+      "volume": 5724731.0
     },
     {
       "date": "2026-11-25",
@@ -5623,7 +5569,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.169,
       "high": 7.289,
       "low": 7.169,
-      "volume": 5280801.0
+      "volume": 5284127.0
     },
     {
       "date": "2026-11-26",
@@ -5631,7 +5577,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.27,
       "high": 7.35,
       "low": 7.247,
-      "volume": 6732649.0
+      "volume": 6736875.0
     },
     {
       "date": "2026-11-27",
@@ -5639,7 +5585,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.441,
       "high": 7.468,
       "low": 7.264,
-      "volume": 7966597.0
+      "volume": 7970448.0
     },
     {
       "date": "2026-11-30",
@@ -5647,7 +5593,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.442,
       "high": 7.504,
       "low": 7.416,
-      "volume": 5507507.0
+      "volume": 5512223.0
     },
     {
       "date": "2026-12-01",
@@ -5655,7 +5601,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.411,
       "high": 7.442,
       "low": 7.298,
-      "volume": 6041305.0
+      "volume": 6044254.0
     },
     {
       "date": "2026-12-02",
@@ -5663,7 +5609,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.348,
       "high": 7.373,
       "low": 7.281,
-      "volume": 5307019.0
+      "volume": 5309819.0
     },
     {
       "date": "2026-12-03",
@@ -5671,7 +5617,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.499,
       "high": 7.515,
       "low": 7.406,
-      "volume": 6717909.0
+      "volume": 6722360.0
     },
     {
       "date": "2026-12-04",
@@ -5679,7 +5625,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.428,
       "high": 7.627,
       "low": 7.417,
-      "volume": 5514521.0
+      "volume": 5516803.0
     },
     {
       "date": "2026-12-07",
@@ -5687,7 +5633,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.663,
       "high": 7.7,
       "low": 7.639,
-      "volume": 5786025.0
+      "volume": 5787721.0
     },
     {
       "date": "2026-12-08",
@@ -5695,7 +5641,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.72,
       "high": 7.728,
       "low": 7.678,
-      "volume": 5801214.0
+      "volume": 5803511.0
     },
     {
       "date": "2026-12-09",
@@ -5703,7 +5649,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.655,
       "high": 7.707,
       "low": 7.622,
-      "volume": 4688791.0
+      "volume": 4690819.0
     },
     {
       "date": "2026-12-10",
@@ -5711,7 +5657,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.709,
       "high": 7.754,
       "low": 7.656,
-      "volume": 6874413.0
+      "volume": 6879054.0
     },
     {
       "date": "2026-12-11",
@@ -5719,7 +5665,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.473,
       "high": 7.506,
       "low": 7.434,
-      "volume": 6477101.0
+      "volume": 6478250.0
     },
     {
       "date": "2026-12-14",
@@ -5727,7 +5673,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.574,
       "high": 7.603,
       "low": 7.558,
-      "volume": 3936410.0
+      "volume": 3940280.0
     },
     {
       "date": "2026-12-15",
@@ -5735,7 +5681,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.563,
       "high": 7.588,
       "low": 7.499,
-      "volume": 3642312.0
+      "volume": 3645293.0
     },
     {
       "date": "2026-12-16",
@@ -5743,7 +5689,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.546,
       "high": 7.575,
       "low": 7.53,
-      "volume": 4134290.0
+      "volume": 4136469.0
     },
     {
       "date": "2026-12-17",
@@ -5751,7 +5697,7 @@ window.AUTO_MARKET_DATA = {
       "close": 7.557,
       "high": 7.564,
       "low": 7.52,
-      "volume": 4004171.0
+      "volume": 4005751.0
     },
     {
       "date": "2026-12-18",
@@ -5759,29 +5705,37 @@ window.AUTO_MARKET_DATA = {
       "close": 7.523,
       "high": 7.615,
       "low": 7.522,
-      "volume": 3790810.0
+      "volume": 3793557.0
+    },
+    {
+      "date": "2026-12-21",
+      "open": 7.53,
+      "close": 7.493,
+      "high": 7.542,
+      "low": 7.476,
+      "volume": 3287780.0
     }
   ],
   "signals": {
-    "generatedAt": "2026-12-18 17:39:50",
+    "generatedAt": "2026-12-21 21:00:18",
     "sentiment": {
-      "date": "2026-12-17",
-      "temperature": 11.0,
-      "marginPercentile": 7.0,
-      "pePercentile": 20.0,
-      "pe": 13.17
+      "date": "2026-12-18",
+      "temperature": 9.0,
+      "marginPercentile": 6.0,
+      "pePercentile": 15.0,
+      "pe": 13.14
     },
     "hs300": {
-      "date": "20261218",
-      "close": 3990.7,
+      "date": "20261221",
+      "close": 3987.46,
       "sixMonthHigh": 5064.27,
-      "drawdownPct": -21.2
+      "drawdownPct": -21.26
     },
     "etf300": {
-      "date": "2026-12-18",
-      "close": 4.078,
+      "date": "2026-12-21",
+      "close": 4.065,
       "sixMonthHigh": 5.095,
-      "drawdownPct": -19.96,
+      "drawdownPct": -20.22,
       "buySignal": true,
       "sellSignal": false,
       "suggestedBuyAmount": 30000,
@@ -5792,10 +5746,10 @@ window.AUTO_MARKET_DATA = {
       "sellReasons": []
     },
     "goldEtf": {
-      "date": "2026-12-18",
-      "close": 7.523,
+      "date": "2026-12-21",
+      "close": 7.493,
       "sixMonthHigh": 9.62,
-      "drawdownPct": -21.8,
+      "drawdownPct": -22.11,
       "buySignal": false,
       "sellSignal": false,
       "reasons": [
@@ -5806,88 +5760,82 @@ window.AUTO_MARKET_DATA = {
       "source": "https://np-listapi.eastmoney.com/comm/web/getNewsByColumns?client=web&biz=web_news_col&column=350&pageSize=80&page=1&req_trace=1",
       "recentNews": [
         {
-          "showTime": "2026-12-19 01:10:00",
-          "mediaName": "证券日报",
-          "title": "长护险补助资金迎管理新规",
-          "summary": "近日，财政部、国家医保局发布《中央财政城乡居民基本医疗保险和护理保险补助资金管理办法》（以下简称《办法》），对长期护理保险（以下简称“长护险”）补助资金进行了详细规定。《办法》明确，长护险补助资金拨入长护险基金，用于支持完成省级长护险实施方案备案的地方，对居民参加长护险给予补助。具体来看，根据《办法》，长护险补助资金采取“当年预拨+次年据实结算”的办法，从2026年开始下达。",
-          "url": "https://insurance.eastmoney.com/news/1214,202612193959465678.html"
+          "showTime": "2026-12-22 04:44:55",
+          "mediaName": "经济参考报",
+          "title": "完善稳市机制 适配科技创新 ——中央经济工作会议定调资本市场改革方向",
+          "summary": "2026年中央经济工作会议提出“完善资本市场稳市机制，促进资本市场平稳健康发展”，并将其置于“统筹发展和安全”框架下。会议还提出，完善适应科技创新规律的金融服务模式。专家指出，会议对于资本市场工作的部署，表明稳市机制建设正从阶段性应对迈向常态化制度建设。",
+          "url": "https://finance.eastmoney.com/news/11215,202612223960602854.html"
         },
         {
-          "showTime": "2026-12-19 01:10:00",
-          "mediaName": "证券日报",
-          "title": "国家邮政局：前11个月快递业务收入同比增长6.3%",
-          "summary": "12月18日，国家邮政局公布2026年1月份至11月份邮政行业运行情况。1月份至11月份，邮政行业业务收入（不包括邮政储蓄银行直接营业收入）累计完成17155.3亿元，同比增长5.1%。其中，快递业务收入累计完成14406.4亿元，同比增长6.3%。1月份至11月份，邮政行业寄递业务量累计完成2026.3亿件，同比增长3.0%。",
-          "url": "https://finance.eastmoney.com/news/1355,202612193959465529.html"
+          "showTime": "2026-12-22 04:44:48",
+          "mediaName": "经济参考报",
+          "title": "申万宏源证券首席经济学家赵伟：以政策优化促扩容提质 2027年消费边际改善可期",
+          "summary": "中央经济工作会议将“培育和激发内需潜力”列为明年经济工作要把握好的重大问题之首，提出“要整体优化扩大内需政策，推动消费扩容提质”。当前消费呈现总量偏弱、结构分化的特征，政策优化的内涵是什么？商品、服务消费如何发力？2027年消费修复有哪些看点？《经济参考报》记者近日专访了申万宏源证券首席经济学家赵伟。“中央经济工作会议对明年内需政策的安排落在‘整体优化’。",
+          "url": "https://finance.eastmoney.com/news/11383,202612223960603525.html"
         },
         {
-          "showTime": "2026-12-19 01:10:00",
-          "mediaName": "证券日报",
-          "title": "今年前11个月证券交易印花税同比增长44.2%",
-          "summary": "12月18日，财政部公布的《2026年1—11月财政收支情况》显示，1月份至11月份，全国一般公共预算收入209592亿元，同比增长4.5%。其中，全国税收收入174121亿元，同比增长5.6%；非税收入35471亿元，同比下降0.6%。分中央和地方看，中央一般公共预算收入94548亿元，同比增长6.9%；地方一般公共预算本级收入115044亿元，同比增长2.7%。",
-          "url": "https://finance.eastmoney.com/news/1352,202612193959465321.html"
+          "showTime": "2026-12-22 04:44:47",
+          "mediaName": "经济参考报",
+          "title": "打通上市“最初一公里” 国家医保局出台新规 创新药挂网进入“快车道”",
+          "summary": "国家医疗保障局21日发布《关于建立创新药等新上市药品首发价格形成机制、分类优化平台挂网服务的通知》，同步发布企业自评量表及《创新药等新上市药品首发价格挂网操作指引（试行）》。根据通知，将实行新上市药品企业自评制度，医保部门根据药品创新程度，分别予以政策支持和引导，推出“一省办理、全国通行”集中挂网受理新模式，兼顾群众用药可及与医药产业创新发展，助力推进全国统一大市场建设。",
+          "url": "https://finance.eastmoney.com/news/1355,202612223960603285.html"
         },
         {
-          "showTime": "2026-12-18 23:23:36",
-          "mediaName": "每日经济新闻",
-          "title": "优化财政投入结构 国常会要求进一步深化公立医院改革",
-          "summary": "12月18日，国务院总理李强主持召开国务院常务会议。会议指出，近年来公立医院改革取得积极成效，医疗服务质量和效率稳步提升。要认真贯彻落实全国卫生与健康大会精神，进一步深化公立医院改革，提高卫生与健康服务稳定性、普惠性、可及性，更好满足人民群众健康需求。",
-          "url": "https://finance.eastmoney.com/news/1352,202612183959432430.html"
+          "showTime": "2026-12-22 04:05:17",
+          "mediaName": "上海证券报",
+          "title": "多地披露2027年一季度地方债发行计划",
+          "summary": "【多地披露2027年一季度地方债发行计划】为稳经济、促投资，多地已着手筹备新一年度发债工作。记者梳理中国债券信息网数据发现，截至12月20日，天津、甘肃、重庆等十余地已披露2027年一季度地方政府债券发行计划，合计规模近万亿元。",
+          "url": "https://bond.eastmoney.com/news/1326,202612223960595340.html"
         },
         {
-          "showTime": "2026-12-18 23:19:00",
-          "mediaName": "证券时报网",
-          "title": "变局之下产业如何跃升？机工智库发布五项研究成果",
-          "summary": "对全球3309个工业AI公开案例的梳理显示，工业AI应用呈现“生产侧局部优化率先突破、全局优化协同相对滞后”的特征；国内在机器视觉、大模型及平台建设上较为活跃，但AI与工业机理的深度融合、源头研发创新和规模化应用仍显不足。上述判断出自12月18日举行的第十一届“百万庄论坛：机工智库发布会（2026）”。",
-          "url": "https://finance.eastmoney.com/news/1355,202612183959433787.html"
+          "showTime": "2026-12-22 02:22:08",
+          "mediaName": "上海证券报",
+          "title": "多家国际组织上调2026年中国经济增速预期",
+          "summary": "全球经济不确定性交织之际，多家国际组织上调2026年中国经济增速预期。世界银行12月21日在北京以“弥合差距，提振需求”为题发布最新一期中国经济简报。报告显示，在高科技投资和出口拉动下，三季度中国经济增速有所回升，今年增速预期与7月发布的上期简报相比，上调了0.1个百分点。经济合作与发展组织（经合组织）则在最新一期经济展望中，将2026年中国经济增速预期上调0.1个百分点。",
+          "url": "https://finance.eastmoney.com/news/1352,202612223960596190.html"
         },
         {
-          "showTime": "2026-12-18 23:02:33",
-          "mediaName": "每日经济新闻",
-          "title": "美团收购麦芽田“附条件”放行：一场隐形赛道的攻防博弈",
-          "summary": "审查历时近一年、创下两项行业“首次”纪录的美团收购麦芽田案终于尘埃落定。12月18日，国家市场监督管理总局（以下简称“市监局”）发布公告，附加限制性条件批准美团收购北京麦芽田网络科技有限公司100%股权案。",
-          "url": "https://finance.eastmoney.com/news/11362,202612183959417718.html"
-        },
-        {
-          "showTime": "2026-12-18 22:50:00",
-          "mediaName": "新京报",
-          "title": "2026年京津冀税务协作联席会议在京召开",
-          "summary": "新京报贝壳财经讯12月18日上午，京津冀税务协作联席会议在京举行。北京市税务局党委书记、局长练奇峰，天津市税务局党委书记、局长任伟，河北省税务局党委书记、局长曹杰锋出席会议并讲话。国家税务总局政策法规司司长戴诗友到会指导。",
-          "url": "https://finance.eastmoney.com/news/1350,202612183959425181.html"
-        },
-        {
-          "showTime": "2026-12-18 22:48:45",
-          "mediaName": "华夏时报网",
-          "title": "“828新政”重塑行业标尺：“好房子”制度化，竞争转向长效运营",
-          "summary": "李贝贝/摄2026年是“十五五”开局之年。这一年，“828”商品住房销售制度改革明确新出让宅地优先现房销售、继续预售须完成主体结构封顶及购房资金全额监管，十余个核心城市配套细则梯次落地，行业正式开启由预售向现房过渡的周期。",
-          "url": "https://finance.eastmoney.com/news/11219,202612183959412646.html"
-        },
-        {
-          "showTime": "2026-12-18 22:41:00",
-          "mediaName": "证券时报网",
-          "title": "广东省金融系统工作会议在广州召开",
-          "summary": "人民财讯12月18日电，广东省金融系统工作会议12月18日在广州召开。会议强调，要以更高站位、更实举措落实好中央经济工作会议以及全国金融系统工作会议部署，不断强化对经济高质量发展的金融支持并实现金融自身高质量发展。",
-          "url": "https://finance.eastmoney.com/news/1352,202612183959413444.html"
-        },
-        {
-          "showTime": "2026-12-18 22:41:00",
+          "showTime": "2026-12-22 01:53:29",
           "mediaName": "新华社",
-          "title": "能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单",
-          "summary": "新华社北京12月18日电题：能源保供有力绿色转型提速——透视2026年能源高质量发展成绩单新华社记者王悦阳国内油气产量再创历史新高，新能源装机规模接连实现历史性跨越，全国统一电力市场建设走深走实……12月18日，2027年全国能源工作会议在北京召开，会议上的一组组数据有力彰显2026年我国能源高质量发展成效。",
-          "url": "https://finance.eastmoney.com/news/1352,202612183959404454.html"
+          "title": "伊朗称在霍尔木兹海峡西部击落一架美军无人机",
+          "summary": "【伊朗称在霍尔木兹海峡西部击落一架美军无人机】据塔斯尼姆通讯社等伊朗媒体21日报道，伊朗军方公共关系部门当天发表声明说，伊防空部队在霍尔木兹海峡西部击落一架美军MQM-170型无人机。",
+          "url": "https://finance.eastmoney.com/news/1350,202612223960593043.html"
+        },
+        {
+          "showTime": "2026-12-22 01:49:51",
+          "mediaName": "证券时报",
+          "title": "当“外贸第一城”遇上AI超级周期，深圳进出口何以狂飙？",
+          "summary": "证券时报记者周春媚3年、6年、11年、2年，这是深圳自2004年进出口总额突破1万亿元后，每再增1万亿元所用的时间。作为“外贸第一城”，2026年前10个月，深圳进出口5.25万亿元，成为内地首个突破5万亿元的城市；前11个月，这一数值继续增至5.8万亿元。回望2024年末，深圳历经11年的漫长爬坡，终于站上进出口4万亿台阶。短短两年过去，它又一举跨上5万亿。",
+          "url": "https://finance.eastmoney.com/news/11134,202612223960593391.html"
+        },
+        {
+          "showTime": "2026-12-22 01:49:46",
+          "mediaName": "证券时报",
+          "title": "LPR报价全年“按兵不动” 实体经济融资成本维持低位",
+          "summary": "证券时报记者贺觉渊12月21日，中国人民银行授权全国银行间同业拆借中心公布的今年最后一期贷款市场报价利率（LPR）维持上期报价不变，其中1年期LPR为3.0%，5年期以上LPR为3.5%，这意味着2026年全年LPR报价未作调整。目前，LPR报价已连续19个月维持不变。LPR是由具有代表性的报价行，根据本行对最优质客户的贷款利率，以公开市场操作利率加点形成的方式报价。",
+          "url": "https://forex.eastmoney.com/news/1174,202612223960593457.html"
+        },
+        {
+          "showTime": "2026-12-22 01:49:42",
+          "mediaName": "证券时报",
+          "title": "北京发布京津冀协同创新联合体建设指引",
+          "summary": "21日，北京市科委、中关村管委会印发《北京市推进京津冀协同创新联合体建设指引》，明确以协同创新联合体为产学研融通的重要载体，推动三地创新资源跨区高效配置，促进科技创新和产业创新深度融合。",
+          "url": "https://finance.eastmoney.com/news/1355,202612223960593656.html"
+        },
+        {
+          "showTime": "2026-12-22 01:49:24",
+          "mediaName": "证券时报",
+          "title": "从“一纸蓝图”到“创新热土” 雄安未来产业聚链成群",
+          "summary": "证券时报记者王小伟沿着雄安新区起步区的东西轴线，央企总部、金融机构建筑群次第铺展，形成高低错落、疏密有致的城市天际线。“金芦苇”、雄安国贸中心双塔与雄忻高铁城市航站楼顶部新月光廊交相辉映，共同绘就标志性景观“三塔映月”。在这里，中国华能搭建的运营监控与应急指挥中心，实现了全国能源站点实时调度、智能预警。",
+          "url": "https://finance.eastmoney.com/news/11376,202612223960592738.html"
         }
       ],
       "media": {
-        "score": 10,
+        "score": 0,
         "triggered": false,
-        "hitCount": 1,
+        "hitCount": 0,
         "strongHitCount": 0,
-        "examples": [
-          {
-            "keyword": "新高",
-            "title": "能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单",
-            "url": "https://finance.eastmoney.com/news/1352,202612183959404454.html"
-          }
-        ]
+        "examples": []
       },
       "social": {
         "score": 0,
